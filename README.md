@@ -186,6 +186,7 @@ solved problems
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Chandann118/leetcode/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0507-perfect-number](https://github.com/Chandann118/leetcode/tree/main/0507-perfect-number/) | Easy |
 | [0836-rectangle-overlap](https://github.com/Chandann118/leetcode/tree/main/0836-rectangle-overlap/) | Easy |
+| [1201-ugly-number-iii](https://github.com/Chandann118/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Chandann118/leetcode/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/Chandann118/leetcode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Chandann118/leetcode/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
@@ -331,6 +332,7 @@ solved problems
 | ------- | ------- |
 | [0268-missing-number](https://github.com/Chandann118/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0367-valid-perfect-square](https://github.com/Chandann118/leetcode/tree/main/0367-valid-perfect-square/) | Easy |
+| [1201-ugly-number-iii](https://github.com/Chandann118/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Chandann118/leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Chandann118/leetcode/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Chandann118/leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -432,6 +434,7 @@ solved problems
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Chandann118/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Chandann118/leetcode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Chandann118/leetcode/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
 ## Sliding Window
@@ -525,6 +528,7 @@ solved problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/Chandann118/leetcode/tree/main/0258-add-digits/) | Easy |
+| [1201-ugly-number-iii](https://github.com/Chandann118/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Chandann118/leetcode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -563,4 +567,20 @@ solved problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Chandann118/leetcode/tree/main/3934-smallest-unique-subarray/) | Hard |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Chandann118/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Chandann118/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Chandann118/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Chandann118/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
