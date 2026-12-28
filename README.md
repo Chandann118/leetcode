@@ -87,6 +87,7 @@ solved problems
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Chandann118/leetcode/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Chandann118/leetcode/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Chandann118/leetcode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Chandann118/leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -463,6 +464,7 @@ solved problems
 | [3364-minimum-positive-sum-subarray](https://github.com/Chandann118/leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Chandann118/leetcode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3904-smallest-stable-index-ii](https://github.com/Chandann118/leetcode/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Chandann118/leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
