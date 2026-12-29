@@ -557,6 +557,7 @@ solved problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/Chandann118/leetcode/tree/main/0175-combine-two-tables/) | Easy |
+| [0180-consecutive-numbers](https://github.com/Chandann118/leetcode/tree/main/0180-consecutive-numbers/) | Medium |
 | [0181-employees-earning-more-than-their-managers](https://github.com/Chandann118/leetcode/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
 | [0196-delete-duplicate-emails](https://github.com/Chandann118/leetcode/tree/main/0196-delete-duplicate-emails/) | Easy |
 | [0262-trips-and-users](https://github.com/Chandann118/leetcode/tree/main/0262-trips-and-users/) | Hard |
