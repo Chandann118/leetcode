@@ -401,6 +401,7 @@ solved problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/Chandann118/leetcode/tree/main/0268-missing-number/) | Easy |
+| [0278-first-bad-version](https://github.com/Chandann118/leetcode/tree/main/0278-first-bad-version/) | Easy |
 | [0367-valid-perfect-square](https://github.com/Chandann118/leetcode/tree/main/0367-valid-perfect-square/) | Easy |
 | [1201-ugly-number-iii](https://github.com/Chandann118/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Chandann118/leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -726,4 +727,8 @@ solved problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Chandann118/leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Chandann118/leetcode/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
